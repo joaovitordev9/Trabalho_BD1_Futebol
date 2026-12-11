@@ -1,0 +1,11 @@
+# Gerado pela compilação
+target/
+
+# Configurações pessoais do IntelliJ
+.idea/workspace.xml
+.idea/shelf/
+
+# Arquivos temporários do Word/draw.io
+~$*
+*.bkp
+.$*

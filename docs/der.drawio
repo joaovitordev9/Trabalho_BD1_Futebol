@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="der" name="DER">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Entidades -->
+        <mxCell id="time" value="TIME" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jogador" value="JOGADOR" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="partida" value="PARTIDA" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="480" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Relacionamentos -->
+        <mxCell id="possui" value="possui" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="120" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mandante" value="é mandante" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="420" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="visitante" value="é visitante" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="560" width="100" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Ligações com cardinalidade -->
+        <mxCell id="e-time-possui" value="1" style="endArrow=none;html=1;" edge="1" parent="1" source="time" target="possui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-possui-jogador" value="N" style="endArrow=none;html=1;" edge="1" parent="1" source="possui" target="jogador">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-time-mandante" value="1" style="endArrow=none;html=1;" edge="1" parent="1" source="time" target="mandante">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-mandante-partida" value="N" style="endArrow=none;html=1;" edge="1" parent="1" source="mandante" target="partida">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-time-visitante" value="1" style="endArrow=none;html=1;" edge="1" parent="1" source="time" target="visitante">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-visitante-partida" value="N" style="endArrow=none;html=1;" edge="1" parent="1" source="visitante" target="partida">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Atributos de TIME (id sublinhado = identificador) -->
+        <mxCell id="t-id" value="id" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1">
+          <mxGeometry x="20" y="210" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t-nome" value="nome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="260" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t-apelido" value="apelido" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="310" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t-cidade" value="cidade" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="360" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t-estadio" value="estadio" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="410" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t-fundacao" value="data_fundacao" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="460" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a-t-id" style="endArrow=none;html=1;" edge="1" parent="1" source="t-id" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-t-nome" style="endArrow=none;html=1;" edge="1" parent="1" source="t-nome" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-t-apelido" style="endArrow=none;html=1;" edge="1" parent="1" source="t-apelido" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-t-cidade" style="endArrow=none;html=1;" edge="1" parent="1" source="t-cidade" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-t-estadio" style="endArrow=none;html=1;" edge="1" parent="1" source="t-estadio" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-t-fundacao" style="endArrow=none;html=1;" edge="1" parent="1" source="t-fundacao" target="time"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Atributos de JOGADOR -->
+        <mxCell id="j-id" value="id" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1">
+          <mxGeometry x="820" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j-nome" value="nome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="80" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j-posicao" value="posicao" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="130" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j-nascimento" value="data_nascimento" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="180" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="j-nacionalidade" value="nacionalidade" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="230" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a-j-id" style="endArrow=none;html=1;" edge="1" parent="1" source="j-id" target="jogador"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-j-nome" style="endArrow=none;html=1;" edge="1" parent="1" source="j-nome" target="jogador"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-j-posicao" style="endArrow=none;html=1;" edge="1" parent="1" source="j-posicao" target="jogador"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-j-nascimento" style="endArrow=none;html=1;" edge="1" parent="1" source="j-nascimento" target="jogador"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-j-nacionalidade" style="endArrow=none;html=1;" edge="1" parent="1" source="j-nacionalidade" target="jogador"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Atributos de PARTIDA -->
+        <mxCell id="p-id" value="id" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1">
+          <mxGeometry x="820" y="400" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p-gols-mandante" value="gols_mandante" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p-gols-visitante" value="gols_visitante" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="500" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p-data" value="data_partida" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="550" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p-competicao" value="competicao" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="820" y="600" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a-p-id" style="endArrow=none;html=1;" edge="1" parent="1" source="p-id" target="partida"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-p-gols-mandante" style="endArrow=none;html=1;" edge="1" parent="1" source="p-gols-mandante" target="partida"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-p-gols-visitante" style="endArrow=none;html=1;" edge="1" parent="1" source="p-gols-visitante" target="partida"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-p-data" style="endArrow=none;html=1;" edge="1" parent="1" source="p-data" target="partida"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a-p-competicao" style="endArrow=none;html=1;" edge="1" parent="1" source="p-competicao" target="partida"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
