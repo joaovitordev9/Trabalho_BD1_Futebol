@@ -8,6 +8,10 @@ O banco vem povoado com os ídolos do Cruzeiro.
 ```
 crud-futebol/
 ├── pom.xml                         → dependência do driver MySQL (mysql-connector-j)
+├── docs/
+│   ├── casos-de-uso.md             → UC01 a UC05, com o diagrama
+│   ├── casos-de-uso.png / .drawio  → diagrama de casos de uso (imagem e editável)
+│   └── der.drawio                  → modelo conceitual
 ├── sql/
 │   ├── 01_schema.sql               → cria o banco cruzeiro_db e as tabelas
 │   ├── 02_povoamento.sql           → 12 times, 30 jogadores, 15 partidas
@@ -43,6 +47,15 @@ e para rodar no Workbench. Se você alterar uma consulta, altere nos dois lugare
 2. Em `ConexaoMySQL.java`, ajuste `USUARIO` e `SENHA`.
 3. Abra a pasta no IntelliJ como projeto Maven. Ele baixa o driver sozinho.
 4. Rode `Main`.
+
+## Casos de uso
+
+![Diagrama de casos de uso](docs/casos-de-uso.png)
+
+UC01 Manter Time, UC02 Manter Jogador, UC03 Manter Partida, UC04 Emitir Relatório e
+UC05 Validar Time (incluído por UC02 e UC03). A descrição de cada um está em
+[`docs/casos-de-uso.md`](docs/casos-de-uso.md); a documentação completa, em
+`Documentacao - CRUD Futebol Cruzeiro.docx`.
 
 ## Modelo
 
