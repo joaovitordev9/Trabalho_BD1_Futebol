@@ -11,7 +11,7 @@ crud-futebol/
 ├── docs/
 │   ├── casos-de-uso.md             → UC01 a UC05, com o diagrama
 │   ├── casos-de-uso.png / .drawio  → diagrama de casos de uso (imagem e editável)
-│   └── der.drawio                  → modelo conceitual
+│   └── der.png / .drawio           → DER, modelo conceitual (imagem e editável)
 ├── sql/
 │   ├── 01_schema.sql               → cria o banco cruzeiro_db e as tabelas
 │   ├── 02_povoamento.sql           → 12 times, 30 jogadores, 15 partidas
@@ -58,6 +58,8 @@ UC05 Validar Time (incluído por UC02 e UC03). A descrição de cada um está em
 `Documentacao - CRUD Futebol Cruzeiro.docx`.
 
 ## Modelo
+
+![DER: Time, Jogador e Partida](docs/der.png)
 
 - **time** (1) —— (N) **jogador**: `jogador.time_id` → `time.id`
 - **time** (1) —— (N) **partida** como mandante: `partida.mandante_id` → `time.id`
