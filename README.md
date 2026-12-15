@@ -11,7 +11,8 @@ crud-futebol/
 ├── docs/
 │   ├── casos-de-uso.md             → UC01 a UC05, com o diagrama
 │   ├── casos-de-uso.png / .drawio  → diagrama de casos de uso (imagem e editável)
-│   └── der.png / .drawio           → DER, modelo conceitual (imagem e editável)
+│   ├── der.png / .drawio           → DER, modelo conceitual (imagem e editável)
+│   └── modelo-logico.png / .drawio → modelo lógico: tabelas, tipos, PK e FK
 ├── sql/
 │   ├── 01_schema.sql               → cria o banco cruzeiro_db e as tabelas
 │   ├── 02_povoamento.sql           → 12 times, 30 jogadores, 15 partidas
@@ -61,6 +62,8 @@ UC05 Validar Time (incluído por UC02 e UC03). A descrição de cada um está em
 
 ![DER: Time, Jogador e Partida](docs/der.png)
 
+![Modelo lógico: tabelas com tipos, PK e FK](docs/modelo-logico.png)
+
 - **time** (1) —— (N) **jogador**: `jogador.time_id` → `time.id`
 - **time** (1) —— (N) **partida** como mandante: `partida.mandante_id` → `time.id`
 - **time** (1) —— (N) **partida** como visitante: `partida.visitante_id` → `time.id`
@@ -90,7 +93,7 @@ enquanto a partida não foi disputada.
 
 - Os times e as datas de fundação são reais.
 - Os jogadores são ídolos reais, cada um cadastrado no clube em que virou ídolo. A data de
-  nascimento do Ruy Cabeção ficou `NULL` (marcada com TODO) para você conferir.
+  nascimento do Ruy Cabeção ficou `NULL` porque não é conhecida.
 - As **partidas são fictícias**: existem só para os relatórios terem o que mostrar.
 - O resultado da consulta 9 depende da data de hoje. Depois de abril de 2027 ela passa a
   retornar vazio, a menos que você cadastre partidas futuras.

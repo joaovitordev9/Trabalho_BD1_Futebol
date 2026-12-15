@@ -26,7 +26,7 @@ INSERT INTO jogador (nome, posicao, data_nascimento, nacionalidade, time_id) VAL
 ('Raul Plassmann',  'GOLEIRO',  '1944-09-27', 'Brasil',    1),
 ('Fábio',           'GOLEIRO',  '1980-09-30', 'Brasil',    1),
 ('Cássio',          'GOLEIRO',  '1987-06-06', 'Brasil',    1),
-('Ruy Cabeção',     'LATERAL',  NULL,         'Brasil',    1), -- TODO: conferir data de nascimento
+('Ruy Cabeção',     'LATERAL',  NULL,         'Brasil',    1), -- data de nascimento desconhecida
 ('Sorín',           'LATERAL',  '1976-05-05', 'Argentina', 1),
 ('Dedé',            'ZAGUEIRO', '1988-07-01', 'Brasil',    1),
 ('Ricardinho',      'VOLANTE',  '1976-06-24', 'Brasil',    1),
