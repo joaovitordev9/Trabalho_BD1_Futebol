@@ -8,10 +8,13 @@ O banco vem povoado com os ídolos do Cruzeiro.
 ```
 crud-futebol/
 ├── pom.xml                         → dependência do driver MySQL (mysql-connector-j)
-├── docs/
-│   ├── casos-de-uso.md             → UC01 a UC05, com o diagrama
-│   ├── casos-de-uso.png / .drawio  → diagrama de casos de uso (imagem e editável)
-│   ├── der.png / .drawio           → DER, modelo conceitual (imagem e editável)
+├── Documentacao - CRUD Futebol.docx → documentação completa do trabalho
+├── CasosdeUso/
+│   ├── casos-de-uso.pdf            → UC01 a UC05, com o diagrama
+│   └── casos-de-uso.png / .drawio  → diagrama de casos de uso (imagem e editável)
+├── Der/
+│   └── der.png / .drawio           → DER, modelo conceitual (imagem e editável)
+├── ModeloLogico/
 │   └── modelo-logico.png / .drawio → modelo lógico: tabelas, tipos, PK e FK
 ├── sql/
 │   ├── 01_schema.sql               → cria o banco cruzeiro_db e as tabelas
@@ -51,18 +54,18 @@ e para rodar no Workbench. Se você alterar uma consulta, altere nos dois lugare
 
 ## Casos de uso
 
-![Diagrama de casos de uso](docs/casos-de-uso.png)
+![Diagrama de casos de uso](CasosdeUso/casos-de-uso.png)
 
-UC01 Manter Time, UC02 Manter Jogador, UC03 Manter Partida, UC04 Emitir Relatório e
+UC01 CRUD Time, UC02 CRUD Jogador, UC03 CRUD Partida, UC04 Emitir Relatório e
 UC05 Validar Time (incluído por UC02 e UC03). A descrição de cada um está em
-[`docs/casos-de-uso.md`](docs/casos-de-uso.md); a documentação completa, em
-`Documentacao - CRUD Futebol Cruzeiro.docx`.
+[`CasosdeUso/casos-de-uso.pdf`](CasosdeUso/casos-de-uso.pdf); a documentação completa, em
+`Documentacao - CRUD Futebol.docx`.
 
 ## Modelo
 
-![DER: Time, Jogador e Partida](docs/der.png)
+![DER: Time, Jogador e Partida](Der/der.png)
 
-![Modelo lógico: tabelas com tipos, PK e FK](docs/modelo-logico.png)
+![Modelo lógico: tabelas com tipos, PK e FK](ModeloLogico/modelo-logico.png)
 
 - **time** (1) —— (N) **jogador**: `jogador.time_id` → `time.id`
 - **time** (1) —— (N) **partida** como mandante: `partida.mandante_id` → `time.id`
